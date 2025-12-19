@@ -62,3 +62,4 @@ datasets/
 ## ✅ Conclusion
 This project demonstrates how Machine Learning and NLP techniques can be effectively used to detect fake news using real-world datasets.
 It provides a strong foundation for further improvements such as deep learning or real-time deployment.
+# news-detection-base
